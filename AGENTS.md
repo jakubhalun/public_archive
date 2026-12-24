@@ -1,5 +1,6 @@
 # Workflow & Version Control
-- **No Unauthorized Git Operations:** NEVER commit, push, or stash changes unless explicitly requested by the user. These operations are permitted only when the user has directly authorized them.
+- You may create branches, stage changes, commit, push, and open pull requests.
+- Merge a pull request or enable auto-merge only if the owner explicitly asks you to merge that specific pull request. If completing the task requires a merge and the owner has not explicitly requested it, stop and wait for their decision.
 
 # Writing style
 
